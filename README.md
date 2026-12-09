@@ -19,9 +19,7 @@
 ## Professional Summary
 
 I am a passionate Python Full-Stack Developer interested in designing, developing and implementing modern web applications.
-
 I enjoy transforming ideas into practical digital solutions using Python, Django and modern frontend technologies.
-
 My focus is on writing clean code, developing functional applications and continuously improving my technical skills.
 
 ## Technical Expertise
@@ -50,6 +48,8 @@ My focus is on writing clean code, developing functional applications and contin
 | Project | Description | Technology |
 |---|---|---|
 | Event Management System | Web application for managing events and related activities. | Python, Django |
+| Job Portfolio | Web application for jobs and related activities. | Python, Django |
+| E-Commerce | Web application for shopping and selecting items. | Python, Django |
 | Personal Portfolio | Personal website showcasing professional skills and projects. | HTML, CSS, JavaScript, Django |
 
 ## GitHub Statistics
@@ -65,7 +65,7 @@ My focus is on writing clean code, developing functional applications and contin
   <a href="https://github.com/digvijaysinghoffcl-eng">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/">
+  <a href="[https://www.linkedin.com/](https://www.linkedin.com/in/digvijay-singh-34a020405/)">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
